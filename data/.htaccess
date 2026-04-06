@@ -1,0 +1,2 @@
+# Block web access to local API key overrides
+Require all denied

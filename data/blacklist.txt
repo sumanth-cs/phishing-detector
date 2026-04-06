@@ -1,0 +1,11 @@
+# Phishing blacklist - one domain or host per line
+# Lines starting with # are ignored
+# Add known phishing domains below (without http/https)
+
+evil-phishing-site.com
+fake-login-bank.com
+secure-verify-account.net
+phishing-example.org
+malicious-site.xyz
+fake-paypal-login.com
+scam-bank-verify.com

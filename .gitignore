@@ -1,0 +1,6 @@
+# Local secrets and overrides
+config/api_keys.local.php
+data/api_keys.local.php
+
+# System files
+.DS_Store
